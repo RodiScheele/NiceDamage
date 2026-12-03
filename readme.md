@@ -48,6 +48,8 @@ For managing custom fonts, use the [SharedMedia](https://www.curseforge.com/wow/
 
 Alternatively, you can add your own font files directly to the `Fonts` folder in the NiceDamage addon directory. Supported formats are `.ttf` and `.otf`. Replace a font file with the same name to override it, but be aware that updates to the addon may overwrite custom files if they share the same name.
 
+You are free to make a contribution to the project on Github (the link to the Github project can be found on the CurseForge project page) and add the font through a pull request. I will then permanently add it to the addon for other the use.
+
 ---
 
 ## Troubleshooting
