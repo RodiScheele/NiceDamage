@@ -1,3 +1,6 @@
+3.2.0
+- Bump toc version
+
 3.1.7
 - Update WoW interface versions
 
