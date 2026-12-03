@@ -1,5 +1,5 @@
 3.2.0
-- Bump toc version
+- Add new font file
 
 3.1.7
 - Update WoW interface versions
