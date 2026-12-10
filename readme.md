@@ -48,8 +48,6 @@ For managing custom fonts, use the [SharedMedia](https://www.curseforge.com/wow/
 
 Alternatively, you can add your own font files directly to the `Fonts` folder in the NiceDamage addon directory. Supported formats are `.ttf` and `.otf`. Replace a font file with the same name to override it, but be aware that updates to the addon may overwrite custom files if they share the same name.
 
-You are free to make a contribution to the project on Github (the link to the Github project can be found on the CurseForge project page) and add the font through a pull request. I will then permanently add it to the addon for other the use.
-
 ---
 
 ## Troubleshooting
@@ -60,6 +58,12 @@ You are free to make a contribution to the project on Github (the link to the Gi
 * **ElvUI Conflicts:** To use NiceDamage with ElvUI:
     * **Option A:** Disable ElvUI's "CombatText" module. Found in ElvUI settings under General > Fonts > Combat Font.
     * **Option B:** Keep NiceDamage enabled to "register" the font in your library, then select that font name inside ElvUI's font settings. Found in ElvUI settings under General > Fonts > Combat Font.
+ 
+---
+
+## FAQ
+* **Is it possible to customize fonts more?** No. The Blizzard addon API changes from Midnight severely limit customization of fonts. The customization that the addon provides is all customization that Blizzard provides with their API.
+* **Can you add this font to the addon?** Yes. Please make a contribution to the project on Github (the link to the Github project can be found on the CurseForge project page) and add the font through a pull request by adding it to the fonts folder and updating fonts.lua. I will then permanently add it to the addon for others to use.
 
 ---
 
