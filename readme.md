@@ -62,7 +62,7 @@ Alternatively, you can add your own font files directly to the `Fonts` folder in
 ---
 
 ## FAQ
-* **Is it possible to customize fonts more?** No. The Blizzard addon API changes from Midnight severely limit customization of fonts. The customization that the addon provides is all customization that Blizzard provides with their API.
+* **Is it possible to customize fonts more?** No. The Blizzard addon API changes from Midnight severely limits customization of fonts. The customization that the addon provides is all customization that Blizzard provides with their API. I also don't want to try and find hacky workarounds since that could also impact performance in a bad way, right now the addon is extremely lightweight and I want to keep it that way.
 * **Can you add this font to the addon?** Yes. Please make a contribution to the project on Github (the link to the Github project can be found on the CurseForge project page) and add the font through a pull request by adding it to the fonts folder and updating fonts.lua. I will then permanently add it to the addon for others to use.
 
 ---
